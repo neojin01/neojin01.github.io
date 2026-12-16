@@ -1,0 +1,72 @@
+.thirdbox {
+    width: auto;
+    height: auto;
+    align-items: center;
+    padding-top: 40px;
+    padding-bottom: 40px;
+    background-color: #4962C7;
+}
+
+.thirdbox div {
+    text-align: center;
+}
+
+.thirdbox h3 {
+    margin: 0;
+    color: white;
+}
+
+.thirdbox p {
+    margin: 0;
+    color: white;
+}
+
+.third_container {
+    display: flex;
+    justify-content: space-between;
+    width: auto;
+    margin: auto;
+    margin-left: 50px;
+    margin-right: 50px;
+    margin-top: 40px;
+}
+
+.thirdbox .third_container .box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.thirdbox .third_container .iconbox {
+    width: 100px;
+    height: 100px;
+    background-color: white;
+    border-radius: 100%;
+    font-size: 50px;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    color: #4962C7;
+}
+
+.thirdbox .title {
+    color: white;
+    font-size: 20px;
+    margin-top: 12px;
+    margin-bottom: 6px;
+    font-weight: 600;
+}
+
+.thirdbox .sub-title {
+    color: white;
+    font-size: 16px;
+    font-weight: 200;
+}
+
+@media screen and (max-width: 768px) {
+    .third_container {
+        flex-direction: column;
+        gap: 40px;
+    }
+}

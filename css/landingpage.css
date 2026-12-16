@@ -1,0 +1,18 @@
+.full_container {
+    display: flex;
+    flex-direction: column;
+}
+
+.cta_button {
+    padding: 12px;
+    background-color: #444444;
+    border: none;
+    border-radius: 4px;
+    color: white;
+    width: 120px;
+    cursor: pointer;
+}
+
+.border {
+    border: solid 1px black;
+}

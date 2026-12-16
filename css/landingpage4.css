@@ -1,0 +1,137 @@
+.fourthbox {
+    width: auto;
+    height: auto;
+    border: 1px solid black;
+    padding: 80px;
+    
+}
+
+.fourthbox .title {
+    margin: 0;
+    text-align: center;
+}
+
+.fourthbox p, .fourthbox h3 {
+    text-align: left;
+    margin: 0;
+}
+
+.fourthbox .container {
+    width: 100%;
+    height: auto;
+    display: flex;
+}
+
+.fourthbox .container .box_container {
+    width: 100%;
+    height: auto;
+    margin-top: 40px;
+}
+
+.fourthbox .container .box_container img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.fourthbox .box_container .box1 {
+    position: relative;
+}
+
+.fourthbox .box1 img {
+    width: 100%;
+    display: block;
+    transition: transform 600ms ease;
+}
+
+.fourthbox .box1 .overlay {
+    transition: transform 600ms ease;
+}
+
+.fourthbox .box1:hover img {
+    transform: scale(0.9);
+}
+
+.fourthbox .box1:hover .overlay {
+    transform: scale(0.9);
+}
+
+.fourthbox .box_container .box2 {
+    position: relative;
+}
+
+.fourthbox .box_container .box3 {
+    position: relative;
+}
+
+.fourthbox .box_container .box4 {
+    position: relative;
+}
+
+.fourthbox .box1 .overlay {
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.5);
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+
+.fourthbox .note1 {
+    position: absolute;
+    left: 40px;
+    top: 60px;
+    color: white;
+}
+
+.fourthbox .note2 {
+    position: absolute;
+    left: 40px;
+    top: 60px;
+    color: white;
+}
+
+.fourthbox .note3 {
+    position: absolute;
+    left: 40px;
+    top: 60px;
+    color: white;
+}
+
+.fourthbox .note4 {
+    position: absolute;
+    left: 40px;
+    top: 60px;
+    color: white;
+}
+
+@media screen and (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+}
+
+.bottom {
+    width: auto;
+    height: auto;
+    padding-left: 40px;
+    padding-right: 40px;
+    padding-top: 40px;
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+}
+
+.bottomboxicon {
+    width: 80px;
+    height: 80px;
+    background: #4962C7;
+    color: white;
+    border-radius: 100%;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    font-size: 32px;
+}

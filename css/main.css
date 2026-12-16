@@ -1,0 +1,132 @@
+@font-face {
+    font-family: 나눔스퀘어네오;
+    src: url(../Font/NanumSquareNeo-Variable.woff2);
+}
+
+.profile {
+    width: 120px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.h3 {
+    font-size: 48px;
+    color: orange;
+    text-align: center;
+    margin-top: 20px;
+    font-family: '나눔스퀘어네오';
+}
+
+.box {
+    font-family: '나눔스퀘어네오';
+    width: 500px;
+    height: auto;
+    background-color: rgb(255, 237, 120);
+    padding: 24px;
+    margin: 20px;
+    border: 1px solid rgb(88, 88, 88);
+    border-radius: 8px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+    font-size: 16px;
+    line-height: 140%;
+    box-shadow: 2px 2px 2px rgba(0, 0, 0, 0.2);
+}
+
+.flex-item {
+    width: 100px;
+    height: 100px;
+    background-color: black;
+    color: white;
+    margin: 4px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.flex-container {
+    display: flex;
+    justify-content: center;
+}
+
+.menubar {
+    background-color: pink;
+    width: 100%;
+    height: 40px;
+    padding: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu-container {
+    display: flex;
+    gap: 16px;
+}
+
+.test {
+    width: 10rem;
+    height: 100px;
+    background: grey;
+}
+
+.pseudo::before {
+    content: 'hi';
+    color: red;
+    font-size: 30px;
+}
+
+
+input[type="file"]::-webkit-file-upload-button {
+    background: skyblue;
+    border: none;
+    padding: 20px;
+}
+
+input::-webkit-input-placeholder {
+    color: red;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+    background: red;
+    width: 16px;
+    height: 16px;
+    appearance: none;
+    border-radius: 8px;
+}
+
+input[type="range"] {
+    appearance: none;
+}
+
+input[type="range"]::-webkit-slider-runnable-track {
+    background: pink;
+    border-radius: 20px;
+}
+
+progress {
+    appearance: none;
+}
+
+progress::-webkit-progress-bar {
+    background: yellow;
+    border-radius: 20px;
+}
+
+progress::-webkit-progress-value {
+    background: orange;
+    border-radius: 20px;
+}
+
+@media screen and (max-width: 1200px) {
+    .h3 {
+        font-size: 30px;
+    }
+
+    .box {
+        font-size: 12px;
+    }
+}

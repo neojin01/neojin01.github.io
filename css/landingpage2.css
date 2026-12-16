@@ -1,0 +1,21 @@
+.secondbox {
+    width: auto;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.secondbox div {
+    text-align: center;
+}
+
+.secondbox h4 {
+    margin: 0;
+}
+
+.secondbox p {
+    margin: 0;
+    margin-top: 8px;
+    margin-bottom: 12px;
+}

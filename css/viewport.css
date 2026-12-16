@@ -1,0 +1,127 @@
+@font-face {
+    font-family: 나눔스퀘어네오;
+    src: url(../Font/NanumSquareNeo-Variable.woff2);
+}
+.container {
+    width: 100%;
+    height: auto;
+    background-color: black;
+    color: white;
+    padding-right: 50px;
+    padding-left: 50px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+}
+
+.content {
+    margin-top: 12px;
+    text-align: center;
+    font-size: 16px;
+    font-family: 나눔스퀘어네오;
+    font-weight: 100;
+
+}
+
+.title {
+    text-align: center;
+    font-size: 24px;
+    font-family: 나눔스퀘어네오;
+    font-weight: 600;
+    margin-top: 32px;
+}
+
+.box {
+    width: 100%;
+    text-align: center;
+}
+
+.container i {
+    background-color: white;
+    width: 100px;
+    height: 100px;
+    border-radius: 50px;
+    padding-top: 32px;
+    color: black;
+}
+
+@media screen and (max-width: 768px) {
+    .container {
+        grid-template-columns: repeat(2, 1fr);
+        column-gap: auto;
+        row-gap: 48px;
+    }
+}
+
+@media screen and (max-width: 576px) {
+    .container {
+        grid-template-columns: repeat(1, 1fr);
+        column-gap: auto;
+        row-gap: 48px;
+    }
+    
+}
+
+.border {
+    border: 1px solid black;
+}
+
+.shop-bg {
+    padding: 20px;
+    background-color: darkgray;
+    overflow: hidden;
+}
+
+.shop-container {
+    display: flex;
+    width: 90%;
+    margin: auto;
+}
+
+.shop-item {
+    width: 33%;
+    padding: 20px;
+}
+
+.shop-item img {
+    width: 100%;
+    display: block;
+}
+
+.overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: black;
+    opacity: 0;
+    transition: opacity 1s;
+    transition-timing-function:cubic-bezier(0.175, 0.885, 0.32, 1.275)
+}
+
+.overlay:hover {
+    opacity: 0.5;
+}
+
+.overlay2 {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: black;
+    opacity: 0.5;
+    transform: translateY(100%);
+    transition: all;
+    transition-duration: 400ms;
+}
+
+
+.shop-item:hover .overlay2 {
+    transform: translateY(50%);
+}
+
+.price {
+    font-family: 나눔스퀘어네오;
+    font-size: 20px;
+    color: white;
+    padding: 24px;
+}
